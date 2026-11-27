@@ -12,12 +12,20 @@
 
 ## 🛢️ About Me
 
-<div class="joplin-table-wrapper"><table class="jop-noMdConv"><tbody class="jop-noMdConv"><tr class="jop-noMdConv"><td width="130" class="jop-noMdConv"><img src="images/Digital Oilfields (DOF) - Logo.png" width="120" height="120" style="border-radius: 50%; object-fit: cover;" class="jop-noMdConv"></td><td class="jop-noMdConv"><h3 id="founder-digital-oilfields-dof" class="jop-noMdConv">Founder — <a href="https://www.linkedin.com/company/digital-oilfields-dof" class="jop-noMdConv"><b>Digital Oilfields (DOF)</b></a></h3><p>Driving the digital transformation of Oil & Gas operations through <strong>Python development</strong>, <strong>machine learning</strong>, and <strong>LLM-powered automation</strong> for smart production optimization.</p><ul class="jop-noMdConv"><li>🔗 Follow the company on <a href="https://www.linkedin.com/company/digital-oilfields-dof">LinkedIn</a></li><li>💬 Join our technical community on <a href="https://www.linkedin.com/groups/15698156/">LinkedIn</a></li><li>📡 Stay updated via our <a href="https://t.me/digital_oilfields_dof">Telegram Channel</a></li></ul></td></tr></tbody></table></div>
+<div class="joplin-table-wrapper"><table class="jop-noMdConv"><tbody class="jop-noMdConv"><tr class="jop-noMdConv"><td width="130" class="jop-noMdConv"><img src="images/Digital Oilfields (DOF) - Logo.png" width="120" height="120" style="border-radius: 50%; object-fit: cover;" class="jop-noMdConv"></td><td class="jop-noMdConv"><h3 id="founder-digital-oilfields-dof" class="jop-noMdConv">Founder — <a href="https://www.linkedin.com/company/digital-oilfields-dof" class="jop-noMdConv"><b>Digital Oilfields (DOF)</b></a></h3><p>Driving the digital transformation of Oil & Gas operations through <strong>Python development</strong>, <strong>machine learning</strong>, and <strong>LLM-powered automation</strong> for smart production optimization.</p><ul class="jop-noMdConv"><li>🔗 Follow the company on <a href="https://www.linkedin.com/company/digital-oilfields-dof">LinkedIn</a></li><li>💬 Join our technical community on <a href="https://www.linkedin.com/groups/15698156/">LinkedIn</a></li><li>📡 Stay updated via our <a href="https://t.me/digital_oilfields_dof">Telegram Channel</a></li><li>💻 Explore our dedicated <a href="https://github.com/digital-oilfield">Digital Oilfields GitHub</a> for digital oilfield software and projects.</li></ul></td></tr></tbody></table></div>
 
 🎥 **Technical Content Creator** — sharing hands-on tutorials and insights on <strong>Python</strong>, <strong>ML workflows</strong>, and <strong>LLM applications</strong> in petroleum engineering.  
 📫 **Email:** **kohanpour.sobhan@gmail.com**
 
 💡 I actively contribute to **digital oilfield projects**, leveraging **advanced Python programming**, **machine learning**, and **LLM-driven solutions** to optimize real-time operations, predictive maintenance, and field management.
+
+🧠 I also have hands-on experience with **Ollama** and its **Python library (`ollama`)** for running local large language models and integrating them into Python applications.
+
+🌐 My current development focus is increasingly on building **Python-based web applications**, particularly with **Reflex** and **Streamlit**, combining data analytics, machine learning, and LLM-powered capabilities.
+
+🚀 I am increasingly moving toward **Agentic AI**, continuously expanding my skill set in **AI agents**, **tool integration**, and **agentic workflows**, while embracing continuous learning and exploring emerging technologies.
+
+🤝 I am particularly enthusiastic about taking on new projects and collaborations in **web application development**, **digital oilfields**, and **AI/ML & LLM-powered applications**, especially those that bring these areas together.
 
 
 ## ⚙️🖥 Tech Stack & Expertise
@@ -36,6 +44,8 @@
 ![Predictive Modeling](https://img.shields.io/badge/Predictive%20Modeling-Production%20Forecasting-orange?style=for-the-badge&logo=fastapi)
 ![LLM Automation](https://img.shields.io/badge/LLM%20Automation-Agentic%20Workflows-blue?style=for-the-badge&logo=openai)
 ![Real-Time AI](https://img.shields.io/badge/Real--Time%20AI-Streaming%20Inference-yellow?style=for-the-badge&logo=vectorworks)
+![Ollama](https://img.shields.io/badge/Ollama-Local%20LLMs-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-Currently%20Learning-8B5CF6?style=for-the-badge)
 
 ### 🐍 Python Ecosystem
 
@@ -48,6 +58,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20Apps-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=FFFFFF)
 ![pyTelegramBotAPI](https://img.shields.io/badge/pyTelegramBotAPI-Telegram%20Bot%20Framework-26A5E4?style=for-the-badge&logo=telegram&logoColor=FFFFFF)
 ![Reflex](https://img.shields.io/badge/Reflex-Frontend%20%26%20Backend-7C6CF3?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Ollama Python](https://img.shields.io/badge/Ollama%20Python-LLM%20Integration-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 
 ### 🛠 Developer Tools & Ops
